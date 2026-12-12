@@ -43,7 +43,7 @@ El análisis combina dos pruebas propias de Polycam con documentación audiovisu
 | Polycam | Segundo borrador publicado con dos pruebas propias, cinco imágenes y referencias; pendiente de revisión final |
 | StageCraft | Segundo borrador disponible; pendiente de revisión personal y acabado multimedia |
 | Introducción común | Publicada; distingue remediación, multimedia e hibridación y presenta la relación entre los casos |
-| Comparación y conclusiones comunes | En preparación |
+| Comparación y conclusiones comunes | Segunda versión publicada como avance; pendiente de revisión final del conjunto |
 | Referencias y declaración de IA | Actualizadas con los avances de ambos casos; registro de interacciones pendiente de completar |
 
 ## Caso 1. Polycam
@@ -137,7 +137,24 @@ Como fotógrafo y editor de vídeo, me interesa poder ver y ajustar el resultado
 
 ## Comparación y conclusiones comunes
 
-**Pendiente:** relacionar ambos casos y elaborar las conclusiones después de revisar los dos análisis.
+### Comparación
+
+Los dos casos permiten relacionar la representación espacial con decisiones audiovisuales diferentes. El contraste se centra en las técnicas que se integran, las operaciones disponibles y las condiciones de cada sistema.
+
+| Aspecto | Polycam, captura LiDAR con iPad | StageCraft, primera temporada de *The Mandalorian* |
+| --- | --- | --- |
+| Representación | Apariencia fotográfica vinculada a la geometría reconstruida de un espacio u objeto. | Entorno digital articulado con cámara, actores y decorados físicos. |
+| Operaciones y decisiones | Explorar otros puntos de vista y recortar el modelo después de capturarlo. | Actualizar la perspectiva con la cámara y ajustar elementos del entorno y la iluminación durante el rodaje. |
+| Énfasis del análisis | Representación híbrida: apariencia y geometría funcionan conjuntamente bajo operaciones espaciales. | Remezclabilidad profunda de técnicas y métodos de cinematografía, gráficos 3D e iluminación. |
+| Condiciones y límites | Las formas reconocibles pueden presentar irregularidades; las pruebas propias no establecen precisión métrica. | Los ajustes dependen de entornos preparados y están condicionados por ciertas sombras precalculadas y por la dificultad para reproducir luz solar directa. |
+
+### Conclusiones
+
+Los dos casos muestran cómo el software transforma la relación entre representación espacial y decisiones audiovisuales. En Polycam, la apariencia capturada permanece vinculada a una geometría que puedo explorar y recortar. En StageCraft, la perspectiva del entorno digital se actualiza con el movimiento de la cámara y las pantallas contribuyen a iluminar lo que se filma. Estas conexiones permiten justificar la hibridación mediante la interacción entre técnicas, representaciones y métodos de trabajo (Manovich, 2013, caps. 3 y 5).
+
+Las posibilidades de cada sistema dependen de cómo se construye y prepara la representación. Las irregularidades de Polycam obligan a valorar su utilidad para un propósito concreto; los ajustes de StageCraft se apoyan en decisiones y trabajo previos.
+
+Como fotógrafo y editor de vídeo, valoro estas posibilidades a partir de las dos pruebas de Polycam y del estudio documental de StageCraft. Su utilidad para la creación audiovisual depende de las decisiones que permiten tomar y de comprender las condiciones de la representación sobre la que se trabaja.
 
 ## Referencias iniciales
 
