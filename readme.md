@@ -5,7 +5,7 @@
 **Asignatura:** Cultura Digital (20.644)  
 **Titulación:** Grado en Multimedia, Universitat Oberta de Catalunya (UOC)  
 **Semestre:** 2026-1  
-**Última actualización:** 11 de diciembre de 2026
+**Última actualización:** 12 de diciembre de 2026
 
 > Documento en elaboración. Se publica para compartir avances y recibir comentarios. Los apartados pendientes están señalados expresamente.
 
@@ -32,16 +32,62 @@ Este trabajo analiza dos casos desde el concepto de hibridación de Lev Manovich
 | Parte | Estado |
 |---|---|
 | Elección de los casos | Publicada en el foro del aula |
-| Polycam | Prueba realizada; análisis pendiente de redacción |
+| Polycam | Segundo borrador publicado con dos pruebas propias, cinco imágenes y referencias; pendiente de revisión final |
 | StageCraft | Segundo borrador disponible; pendiente de revisión personal y acabado multimedia |
 | Introducción y conclusiones comunes | Pendientes |
-| Referencias y declaración de IA | Iniciales; se actualizarán durante el proceso |
+| Referencias y declaración de IA | Actualizadas con los avances de ambos casos; registro de interacciones pendiente de completar |
 
 ## Caso 1. Polycam
 
-**Estado:** pendiente de redacción.
+**Estado:** segundo borrador publicado como avance; pendiente de revisión final del conjunto.
 
-Se ha realizado una prueba con un iPad con LiDAR y se han registrado observaciones para analizar las posibilidades y los límites de la representación construida. Se incorporarán el análisis y las evidencias seleccionadas durante el desarrollo del trabajo.
+### Una captura que permite cambiar de punto de vista
+
+Una fotografía convencional conserva el punto de vista de la toma. Polycam permite construir un modelo de un espacio u objeto y examinarlo desde otros ángulos. Analizo su captura LiDAR con iPad mediante dos pruebas personales: el salón y una silla. Me interesa cómo articula apariencia fotográfica, profundidad y geometría en una representación que se puede explorar y editar.
+
+### Cómo se construye la representación
+
+En este modo, el sensor LiDAR aporta profundidad y la cámara registra imágenes. El software construye una malla 3D, formada por vértices y caras, que se presenta con texturas. Polycam documenta la generación de esta malla ([s. f.-b](https://learn.poly.cam/hc/en-us/articles/36655587097620-How-to-Use-Space-Mode-with-LiDAR-enabled-devices)). Su ficha de exportación describe también mapas de profundidad y parámetros de cámara ([s. f.-a](https://learn.poly.cam/hc/en-us/articles/38276871185044-How-to-Extract-Raw-Data-and-What-Is-Included)). Estas fuentes permiten identificar tipos de datos del sistema; mis observaciones se centran en el modelo resultante.
+
+### Dos pruebas personales
+
+Primero intenté capturar el salón caminando alrededor de los muebles. Después recorté las zonas donde aparecían la cocina y los dormitorios. Me sorprendió poder examinar el espacio desde distintos puntos de vista. Algunas zonas quedaron incompletas y las patas de las sillas aparecían deformadas o aparentemente unidas, incluso al girar el modelo en Clay, sin texturas.
+
+Realicé una segunda captura LiDAR de una silla y la aislé mediante un recorte posterior en Polycam. Guardé dos ángulos en Texture y Clay y una fotografía real de referencia. Aquí se distinguen las cuatro patas, aunque persisten irregularidades visibles, especialmente en el respaldo y algunos contornos bajo el asiento. Los protectores grises de las patas y las piezas de madera bajo el asiento pertenecen a la silla real.
+
+### La hibridación de la representación
+
+En «Comparación entre hibridez y multimedia», Manovich (2013, cap. 3) describe la integración de técnicas, interfaces y formas de representación en una experiencia nueva y coherente. Una galería de fotografías junto a un modelo 3D podría mantener ambos medios separados; en Polycam, la apariencia capturada forma parte de la superficie tridimensional que exploramos. La captura digitaliza el objeto, y la hibridación permite analizar cómo se reconfigura su representación.
+
+Al girar el modelo, el visor calcula una nueva vista a partir de la geometría texturada. La apariencia registrada permanece vinculada a las superficies y se representa desde la posición de una cámara virtual. Así puedo examinar el objeto desde otros puntos de vista después de capturarlo. Justifico la hibridación por esa dependencia entre apariencia, geometría y operaciones.
+
+En «Estrategias de hibridación» (cap. 3), Manovich contempla representaciones híbridas con técnicas de interacción ya existentes. Sitúo aquí el argumento principal de Polycam. Photosynth aparece en el libro como antecedente de reconstrucción espacial a partir de fotografías; Polycam permite estudiar esa relación mediante otro caso y un procedimiento LiDAR.
+
+En «Una remezclabilidad profunda» (cap. 5), Manovich analiza la interacción entre técnicas y métodos de distintos medios. Aplico esta idea a Polycam: la captura fotográfica aporta la apariencia; la geometría condiciona cómo se muestra desde cada posición. La textura queda integrada en las operaciones espaciales del modelo, incluido su recorte. Esta relación entre técnicas sustenta una lectura complementaria a la clasificación como representación híbrida.
+
+### Límites y decisiones
+
+La comparación Texture/Clay de la figura 1 permite observar la apariencia texturada y las irregularidades de superficie. Las ondulaciones aparentes del respaldo se aprecian mejor en Clay, que también incorpora sombreado. Smrčková y colaboradores documentan modelos texturados reconocibles con limitaciones en detalles; en su estudio, las cadenas de un monumento no aparecían en el modelo Polycam LiDAR ([2024, apartado 3.2](https://www.mdpi.com/2075-5309/14/5/1279)). Es un contraste pertinente entre objetos y condiciones diferentes.
+
+| Texture A | Clay A |
+| --- | --- |
+| ![Silla de la segunda prueba con la apariencia del tapizado, la madera y el suelo.](PEC3_Polycam_recursos/silla_textura_A.png) | ![Misma silla desde un ángulo comparable sin texturas, con irregularidades visibles especialmente en el respaldo.](PEC3_Polycam_recursos/silla_clay_A.png) |
+
+*Figura 1. Segunda prueba: comparación cualitativa de Texture y Clay. Los encuadres y tamaños difieren; las vistas no permiten una superposición métrica. Capturas propias.*
+
+![Fotografía lateral de la silla real que permite identificar sus elementos constructivos y los protectores de las patas.](PEC3_Polycam_recursos/silla_foto_referencia.jpg)
+
+*Figura 2. Fotografía real de referencia, de autoría propia. Su vista lateral no reproduce exactamente los ángulos del modelo ni documenta de frente todo el respaldo. Copia de visualización del original HEIC.*
+
+Segundo ángulo de apoyo: [Texture B](PEC3_Polycam_recursos/silla_textura_B.png) y [Clay B](PEC3_Polycam_recursos/silla_clay_B.png).
+
+Mis pruebas son cualitativas: no he medido precisión ni determinado las causas de las irregularidades. Una zona negra en Clay tampoco demuestra un agujero. Las diferencias entre los dos escaneos no prueban que el recorte mejorase la reconstrucción. Recortar es una decisión de edición sobre qué conservar.
+
+### Valoración personal
+
+Como fotógrafo y editor de vídeo, me interesa la posibilidad de utilizar Polycam para explorar localizaciones y estudiar encuadres antes de grabar. Para ese uso, me bastaría un modelo reconocible del espacio, aunque tuviera algunas deformaciones. Poder examinarlo desde distintos puntos de vista me serviría como referencia para preparar el rodaje. De momento, considero Polycam una herramienta de experimentación.
+
+Esta posibilidad conecta mi interés por la planificación audiovisual con la transformación analizada: la captura se convierte en una representación espacial que puedo seguir explorando. Su utilidad dependería de poder reconocer el espacio y estudiar esos encuadres a pesar de las irregularidades.
 
 ## Caso 2. StageCraft
 
@@ -90,7 +136,12 @@ Como fotógrafo y editor de vídeo, me interesa poder ver y ajustar el resultado
 - Grusby, G. (2020, 20 de febrero). [*Groundbreaking LED stage production technology created for hit Lucasfilm series “The Mandalorian”*](https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/). Industrial Light & Magic.
 - Holben, J. (2020, 6 de febrero). [*The Mandalorian: This Is the Way*](https://theasc.com/article/the-mandalorian/). American Cinematographer.
 - Industrial Light & Magic. (2020, 20 de febrero). [*The Virtual Production of The Mandalorian Season One*](https://www.youtube.com/watch?v=gUnxzVOs3rk) [Vídeo]. YouTube.
-- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. Edición digital consultada: capítulos 3 y 5.
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. Edición digital consultada: capítulo 3, «Comparación entre hibridez y multimedia» y «Estrategias de hibridación»; capítulo 5, «Una remezclabilidad profunda».
+- OpenAI. (s. f.-a). [*ChatGPT*](https://chatgpt.com/) [Herramienta de inteligencia artificial generativa]. Consultado el 12 de diciembre de 2026.
+- OpenAI. (s. f.-b). [*Codex*](https://openai.com/codex/) [Asistente de inteligencia artificial]. Consultado el 12 de diciembre de 2026.
+- Polycam. (s. f.-a). [*How to Extract Raw Data and What Is Included*](https://learn.poly.cam/hc/en-us/articles/38276871185044-How-to-Extract-Raw-Data-and-What-Is-Included). Polycam Help Center. Consultado el 12 de diciembre de 2026.
+- Polycam. (s. f.-b). [*How to Use Space Mode with (LiDAR-enabled devices)*](https://learn.poly.cam/hc/en-us/articles/36655587097620-How-to-Use-Space-Mode-with-LiDAR-enabled-devices). Polycam Help Center. Consultado el 12 de diciembre de 2026.
+- Smrčková, D., Chromčák, J., Ižvoltová, J., y Sásik, R. (2024). Usage of a Conventional Device with LiDAR Implementation for Mesh Model Creation. *Buildings, 14*(5), 1279. [doi:10.3390/buildings14051279](https://doi.org/10.3390/buildings14051279).
 - Swords, J., y Willment, N. (2024). The emergence of virtual production – a research agenda. *Convergence: The International Journal of Research into New Media Technologies, 30*(5), 1557–1574. [https://doi.org/10.1177/13548565241253903](https://doi.org/10.1177/13548565241253903).
 
 ## Comentarios y colaboración
@@ -99,9 +150,11 @@ Las [Issues](https://github.com/jmuriels/PEC3_Manovich_Reloaded/issues) están d
 
 ## Uso de inteligencia artificial
 
-Durante el desarrollo se ha utilizado ChatGPT/Codex (OpenAI) como apoyo para localizar y contrastar documentación, explicar conceptos, organizar el trabajo, elaborar y revisar borradores y preparar el repositorio. La elección de los casos y la valoración personal de StageCraft han sido confirmadas por el estudiante.
+Durante el desarrollo se ha utilizado [ChatGPT](https://chatgpt.com/) y [Codex](https://openai.com/codex/) (OpenAI, s. f.-a, s. f.-b) para localizar y contrastar documentación, explicar conceptos de Manovich, organizar el trabajo, elaborar y revisar borradores de ambos casos, examinar las capturas aportadas y preparar y publicar el repositorio. La ayuda ha incluido la redacción y revisión conceptual del texto.
 
-Este documento continúa en revisión. La declaración final y el registro de interacciones se completarán para reflejar las intervenciones efectivamente realizadas.
+Las dos pruebas de Polycam, los recortes de los modelos y la fotografía y capturas que las documentan fueron realizados por el estudiante. La elección de los casos y las valoraciones personales de Polycam y StageCraft han sido confirmadas por él.
+
+Este documento continúa en revisión. El registro de interacciones se completará para reflejar las intervenciones efectivamente realizadas.
 
 ## Licencia
 
