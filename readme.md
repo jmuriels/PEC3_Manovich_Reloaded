@@ -23,9 +23,17 @@
 
 ## Planteamiento
 
-Este trabajo analiza dos casos desde el concepto de hibridación de Lev Manovich: Polycam y StageCraft aplicado a la primera temporada de *The Mandalorian*. Ambos permiten estudiar procesos relacionados: construir una representación digital del espacio y utilizar entornos digitales durante un rodaje físico.
+El software transforma tanto las imágenes que producimos como las operaciones con las que trabajamos sobre ellas. Este ensayo analiza esa transformación mediante Polycam y StageCraft, con la representación del espacio y las decisiones audiovisuales como hilo conductor.
 
-**Pendiente:** desarrollar la introducción común y la distinción entre hibridación, multimedia y remediación al integrar los dos análisis.
+Para situar el análisis, conviene distinguir tres conceptos. En «Comparación entre apariencia y función», Manovich (2013, cap. 1) recoge la definición de **remediación** de Bolter y Grusin: la representación de un medio en otro. Al estudiar los medios informáticos, propone atender también a su funcionamiento: qué operaciones permiten realizar y cómo transforman prácticas anteriores.
+
+En «Comparación entre hibridez y multimedia» (cap. 3), explica que una presentación **multimedia** puede reunir medios que conservan sus lenguajes y técnicas. En la **hibridación**, sus técnicas, interfaces y formas de representación se integran en una experiencia nueva y coherente. Una página con texto, fotografías y vídeos puede mantener separadas las operaciones de cada medio. Analizar una hibridación requiere explicar cómo interactúan y se reconfiguran. Estas perspectivas pueden solaparse: reconocer continuidades con medios anteriores o compartir varios formatos es compatible con estudiar esa integración.
+
+El concepto de **remezclabilidad profunda** amplía este enfoque a la interacción entre técnicas, métodos de trabajo y formas de representación, además de los contenidos (Manovich, 2013, cap. 5, «Una remezclabilidad profunda»).
+
+Polycam permite capturar un entorno físico y explorarlo después como modelo 3D texturado. StageCraft, aplicado a la primera temporada de *The Mandalorian*, conecta los entornos digitales con la cámara, la iluminación y los decorados del rodaje físico. Los casos permiten examinar cómo el software vincula la fotografía, el espacio 3D y la producción audiovisual, y cómo esa relación interviene en la exploración y construcción de la imagen.
+
+El análisis combina dos pruebas propias de Polycam con documentación audiovisual y académica sobre StageCraft, atendiendo a las posibilidades y los límites de cada sistema.
 
 ## Estado del trabajo
 
@@ -34,7 +42,8 @@ Este trabajo analiza dos casos desde el concepto de hibridación de Lev Manovich
 | Elección de los casos | Publicada en el foro del aula |
 | Polycam | Segundo borrador publicado con dos pruebas propias, cinco imágenes y referencias; pendiente de revisión final |
 | StageCraft | Segundo borrador disponible; pendiente de revisión personal y acabado multimedia |
-| Introducción y conclusiones comunes | Pendientes |
+| Introducción común | Publicada; distingue remediación, multimedia e hibridación y presenta la relación entre los casos |
+| Comparación y conclusiones comunes | En preparación |
 | Referencias y declaración de IA | Actualizadas con los avances de ambos casos; registro de interacciones pendiente de completar |
 
 ## Caso 1. Polycam
@@ -136,7 +145,7 @@ Como fotógrafo y editor de vídeo, me interesa poder ver y ajustar el resultado
 - Grusby, G. (2020, 20 de febrero). [*Groundbreaking LED stage production technology created for hit Lucasfilm series “The Mandalorian”*](https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/). Industrial Light & Magic.
 - Holben, J. (2020, 6 de febrero). [*The Mandalorian: This Is the Way*](https://theasc.com/article/the-mandalorian/). American Cinematographer.
 - Industrial Light & Magic. (2020, 20 de febrero). [*The Virtual Production of The Mandalorian Season One*](https://www.youtube.com/watch?v=gUnxzVOs3rk) [Vídeo]. YouTube.
-- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. Edición digital consultada: capítulo 3, «Comparación entre hibridez y multimedia» y «Estrategias de hibridación»; capítulo 5, «Una remezclabilidad profunda».
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, trad.). Editorial UOC. Edición digital consultada: capítulo 1, «Comparación entre apariencia y función»; capítulo 3, «Comparación entre hibridez y multimedia» y «Estrategias de hibridación»; capítulo 5, «Una remezclabilidad profunda».
 - OpenAI. (s. f.-a). [*ChatGPT*](https://chatgpt.com/) [Herramienta de inteligencia artificial generativa]. Consultado el 12 de diciembre de 2026.
 - OpenAI. (s. f.-b). [*Codex*](https://openai.com/codex/) [Asistente de inteligencia artificial]. Consultado el 12 de diciembre de 2026.
 - Polycam. (s. f.-a). [*How to Extract Raw Data and What Is Included*](https://learn.poly.cam/hc/en-us/articles/38276871185044-How-to-Extract-Raw-Data-and-What-Is-Included). Polycam Help Center. Consultado el 12 de diciembre de 2026.
