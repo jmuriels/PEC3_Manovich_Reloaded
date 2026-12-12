@@ -41,7 +41,7 @@ El análisis combina dos pruebas propias de Polycam con documentación audiovisu
 |---|---|
 | Elección de los casos | Publicada en el foro del aula |
 | Polycam | Segundo borrador publicado con dos pruebas propias, cinco imágenes y referencias; pendiente de revisión final |
-| StageCraft | Segundo borrador disponible; pendiente de revisión personal y acabado multimedia |
+| StageCraft | Segundo borrador publicado con dos figuras (tres fotogramas), pies y textos alternativos; pendiente de revisión final |
 | Introducción común | Publicada; distingue remediación, multimedia e hibridación y presenta la relación entre los casos |
 | Comparación y conclusiones comunes | Segunda versión publicada como avance; pendiente de revisión final del conjunto |
 | Referencias y declaración de IA | Actualizadas con los avances de ambos casos; registro de interacciones pendiente de completar |
@@ -100,7 +100,7 @@ Esta posibilidad conecta mi interés por la planificación audiovisual con la tr
 
 ## Caso 2. StageCraft
 
-**Estado:** segundo borrador de trabajo, pendiente de revisión personal.
+**Estado:** segundo borrador con figuras y referencias, pendiente de revisión final del conjunto.
 
 ### Un escenario que forma parte de la imagen
 
@@ -116,7 +116,17 @@ En «Comparación entre hibridez y multimedia», Manovich (2013, cap. 3) sitúa 
 
 La primera relaciona la cámara física con el espacio 3D. Su movimiento proporciona datos para actualizar la vista del entorno virtual y mantener la coherencia de la perspectiva desde el objetivo de rodaje. En el vídeo de ILM, el fragmento [3:38–3:47](https://www.youtube.com/watch?v=gUnxzVOs3rk&t=218s) muestra una cámara desplazándose sobre raíles y explica la aplicación de texturas fotográficas a la geometría 3D. Una operación cinematográfica queda vinculada al cálculo de una representación digital.
 
+| En torno a 3:40 | En torno a 3:43 |
+| --- | --- |
+| ![Equipo de cámara sobre raíles a la derecha y monitor de rodaje en primer término.](PEC3_StageCraft_recursos/stagecraft_camara_0340.png) | ![Equipo en otra posición sobre los raíles y un encuadre diferente en el monitor de rodaje.](PEC3_StageCraft_recursos/stagecraft_camara_0343.png) |
+
+*Figura 3. Cámara sobre raíles y monitor de rodaje en dos momentos de la secuencia, en torno a 3:40 y 3:43. Se aprecian cambios en la posición del equipo y en el encuadre mostrado en el monitor. Fotogramas de Industrial Light & Magic (2020). [Ver el fragmento 3:38–3:47](https://www.youtube.com/watch?v=gUnxzVOs3rk&t=218s).*
+
 La segunda conexión afecta a la iluminación. En [3:23–3:35](https://www.youtube.com/watch?v=gUnxzVOs3rk&t=203s), se explica cómo la iluminación basada en imágenes, empleada en gráficos por ordenador, se aplica a un sujeto físico mediante las pantallas LED. El entorno representado adquiere una función material en el plató: contribuye a iluminar lo que la cámara registra. El espacio digital cumple así funciones conectadas: representa el escenario desde la cámara y contribuye a iluminar a quienes lo habitan físicamente. Dentro de las estrategias del capítulo 3, esta representación espacial híbrida articula el decorado físico con el entorno 3D para el rodaje. La remezclabilidad profunda permite explicar la conexión de sus técnicas y operaciones.
+
+![Personajes y entorno de apariencia rocosa, con una segunda vista insertada en la esquina inferior izquierda.](PEC3_StageCraft_recursos/stagecraft_iluminacion_0329.png)
+
+*Figura 4. Personajes y entorno, con una segunda vista insertada en la esquina inferior izquierda, en torno a 3:29. En esta secuencia, ILM explica la contribución de las pantallas LED a la iluminación de sujetos físicos. Fotograma de Industrial Light & Magic (2020). [Ver el fragmento 3:23–3:35](https://www.youtube.com/watch?v=gUnxzVOs3rk&t=203s).*
 
 ### Preparar antes para decidir durante
 
